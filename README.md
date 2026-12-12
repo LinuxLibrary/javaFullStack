@@ -69,7 +69,8 @@ graph TD
 > <details>
 > <summary><strong>☕ Core Java</strong> — 49 notes · <code>backend/coreJava/notes/</code></summary>
 >
-> **Fundamentals**
+> <details>
+> <summary><strong>Fundamentals</strong></summary>
 >
 > - [01 - Input (Scanner)](backend/coreJava/notes/01-input-scanner.md)
 > - [02 - Basic Arithmetic & Console I/O](backend/coreJava/notes/02-basic-arithmetic.md)
@@ -90,7 +91,10 @@ graph TD
 > - [17 - Advanced Arrays (2D, Jagged, Varargs)](backend/coreJava/notes/17-advanced-arrays.md)
 > - [18 - Tic Tac Toe (Game Loop & Win Detection)](backend/coreJava/notes/18-tic-tac-toe.md)
 >
-> **Object-Oriented & Core Libraries**
+> </details>
+>
+> <details>
+> <summary><strong>Object-Oriented & Core Libraries</strong></summary>
 >
 > - [19 - Packages & Access Modifiers](backend/coreJava/notes/19-packages-modifiers.md)
 > - [20 - Object-Oriented Programming (Encapsulation, Inheritance)](backend/coreJava/notes/20-oop.md)
@@ -110,7 +114,10 @@ graph TD
 > - [34 - Java I/O (Streams, Files, Readers/Writers)](backend/coreJava/notes/34-java-io.md)
 > - [35 - Serialization](backend/coreJava/notes/35-serialization.md)
 >
-> **Concurrency, Functional & JVM**
+> </details>
+>
+> <details>
+> <summary><strong>Concurrency, Functional & JVM</strong></summary>
 >
 > - [36 - Multithreading](backend/coreJava/notes/36-multithreading.md)
 > - [37 - Concurrency Utilities (java.util.concurrent)](backend/coreJava/notes/37-concurrency-utils.md)
@@ -123,12 +130,17 @@ graph TD
 > - [44 - SOLID Principles](backend/coreJava/notes/44-solid-principles.md)
 > - [45 - Design Patterns](backend/coreJava/notes/45-design-patterns.md)
 >
-> **Modern Java & Advanced Topics**
+> </details>
+>
+> <details>
+> <summary><strong>Modern Java & Advanced Topics</strong></summary>
 >
 > - [46 - Modern Java Features (8 → 21)](backend/coreJava/notes/46-modern-java-features.md)
 > - [47 - Records & Sealed Types](backend/coreJava/notes/47-records-sealed-types.md)
 > - [48 - Reflection & Annotations](backend/coreJava/notes/48-reflection-annotations.md)
 > - [49 - NIO, Files & Networking](backend/coreJava/notes/49-nio-files-networking.md)
+>
+> </details>
 >
 > </details>
 
@@ -165,7 +177,8 @@ graph TD
 > <details>
 > <summary><strong>🍃 Spring &amp; Spring Boot</strong> — 18 notes · <code>backend/spring/notes/</code></summary>
 >
-> **Core & Web**
+> <details>
+> <summary><strong>Core & Web</strong></summary>
 >
 > - [01 - Spring Core: IoC Container & Dependency Injection](backend/spring/notes/01-spring-core-ioc-di.md)
 > - [02 - Spring Bean Scopes & Configuration](backend/spring/notes/02-bean-scopes-config.md)
@@ -176,24 +189,35 @@ graph TD
 > - [09 - Spring MVC & Thymeleaf](backend/spring/notes/09-spring-mvc-thymeleaf.md)
 > - [10 - Spring AOP (Aspect-Oriented Programming)](backend/spring/notes/10-spring-aop.md)
 >
-> **Security & Architecture**
+> </details>
+>
+> <details>
+> <summary><strong>Security & Architecture</strong></summary>
 >
 > - [07 - Spring Security (Authentication & Authorization)](backend/spring/notes/07-spring-security.md)
 > - [08 - JWT Authentication (Stateless API Security)](backend/spring/notes/08-jwt-authentication.md)
 > - [11 - Microservices with Spring Boot & Spring Cloud](backend/spring/notes/11-microservices.md)
 > - [12 - Configuration, Profiles, Caching & Scheduling](backend/spring/notes/12-config-caching-scheduling.md)
 >
-> **Quality & Operations**
+> </details>
+>
+> <details>
+> <summary><strong>Quality & Operations</strong></summary>
 >
 > - [13 - Testing Spring Boot Applications](backend/spring/notes/13-testing.md)
 > - [14 - Actuator, Observability & Production Readiness](backend/spring/notes/14-actuator-observability.md)
 > - [15 - Deploying Spring Boot (Docker, CI/CD, Cloud)](backend/spring/notes/15-deployment.md)
 >
-> **Reactive, Boilerplate Reduction & Batch**
+> </details>
+>
+> <details>
+> <summary><strong>Reactive, Boilerplate Reduction & Batch</strong></summary>
 >
 > - [16 - WebClient & Reactive Programming (WebFlux)](backend/spring/notes/16-webclient-webflux.md)
 > - [17 - Reducing Boilerplate: Lombok & MapStruct](backend/spring/notes/17-lombok-mapstruct.md)
 > - [18 - Spring Batch & Application Events](backend/spring/notes/18-spring-batch-events.md)
+>
+> </details>
 >
 > </details>
 
