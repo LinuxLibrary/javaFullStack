@@ -78,6 +78,12 @@ Notes live in [`backend/coreJava/notes/`](backend/coreJava/notes).
 - [44 - SOLID Principles](backend/coreJava/notes/44-solid-principles.md)
 - [45 - Design Patterns](backend/coreJava/notes/45-design-patterns.md)
 
+### Modern Java & Advanced Topics
+- [46 - Modern Java Features (8 → 21)](backend/coreJava/notes/46-modern-java-features.md)
+- [47 - Records & Sealed Types](backend/coreJava/notes/47-records-sealed-types.md)
+- [48 - Reflection & Annotations](backend/coreJava/notes/48-reflection-annotations.md)
+- [49 - NIO, Files & Networking](backend/coreJava/notes/49-nio-files-networking.md)
+
 ---
 
 ## Backend — Advanced Java
@@ -88,6 +94,10 @@ Notes live in [`backend/advancedJava/notes/`](backend/advancedJava/notes).
 - [03 - Filters, Listeners & Web Security Basics](backend/advancedJava/notes/03-filters-listeners-security.md)
 - [04 - Maven Build Tool](backend/advancedJava/notes/04-maven.md)
 - [05 - JUnit, Testing & Logging](backend/advancedJava/notes/05-junit-testing-logging.md)
+- [06 - JDBC Advanced (Pooling, Transactions, Batching)](backend/advancedJava/notes/06-jdbc-advanced.md)
+- [07 - Web Application Architecture & MVC](backend/advancedJava/notes/07-web-app-mvc.md)
+- [08 - JSON Processing (Jackson & friends)](backend/advancedJava/notes/08-json-processing.md)
+- [09 - Gradle Build Tool](backend/advancedJava/notes/09-gradle-build-tool.md)
 
 ---
 
@@ -100,6 +110,9 @@ Notes live in [`backend/database/notes/`](backend/database/notes).
 - [04 - Indexes, Transactions and Concurrency](backend/database/notes/04-indexes-transactions.md)
 - [05 - Advanced SQL (Subqueries, Views, Stored Procedures, Window Functions)](backend/database/notes/05-advanced-sql.md)
 - [06 - NoSQL & Database Selection](backend/database/notes/06-nosql-selection.md)
+- [07 - SQL Functions & NULL Handling](backend/database/notes/07-sql-functions-null-handling.md)
+- [08 - MySQL Specifics](backend/database/notes/08-mysql-specifics.md)
+- [09 - Query Performance, Migrations & Data Modeling](backend/database/notes/09-performance-migrations-modeling.md)
 
 ---
 
@@ -127,6 +140,11 @@ Notes live in [`backend/spring/notes/`](backend/spring/notes).
 - [14 - Actuator, Observability & Production Readiness](backend/spring/notes/14-actuator-observability.md)
 - [15 - Deploying Spring Boot (Docker, CI/CD, Cloud)](backend/spring/notes/15-deployment.md)
 
+### Reactive, Boilerplate Reduction & Batch
+- [16 - WebClient & Reactive Programming (WebFlux)](backend/spring/notes/16-webclient-webflux.md)
+- [17 - Reducing Boilerplate: Lombok & MapStruct](backend/spring/notes/17-lombok-mapstruct.md)
+- [18 - Spring Batch & Application Events](backend/spring/notes/18-spring-batch-events.md)
+
 ---
 
 ## DevSecOps Tools
@@ -138,6 +156,9 @@ Notes live in [`devsecops/notes/`](devsecops/notes).
 - [04 - Kubernetes Fundamentals](devsecops/notes/04-kubernetes.md)
 - [05 - Linux Essentials for Developers](devsecops/notes/05-linux-essentials.md)
 - [06 - DevSecOps (Shift-Left Security)](devsecops/notes/06-devsecops.md)
+- [07 - Infrastructure as Code with Terraform](devsecops/notes/07-terraform-iac.md)
+- [08 - Configuration Management with Ansible](devsecops/notes/08-ansible-config-management.md)
+- [09 - Monitoring, Logging & Observability](devsecops/notes/09-monitoring-logging-observability.md)
 
 ---
 
@@ -146,6 +167,10 @@ Notes live in [`frontend/html/Notes/`](frontend/html/Notes).
 
 - [01 - HTML Intro](frontend/html/Notes/01-Intro.md)
 - [02 - HTML Elements, Forms & HTML5](frontend/html/Notes/02-html-elements-forms.md)
+- [03 - Images, Media & Graphics](frontend/html/Notes/03-images-media-graphics.md)
+- [04 - Forms & Validation](frontend/html/Notes/04-forms-validation.md)
+- [05 - Semantics & Accessibility](frontend/html/Notes/05-semantics-accessibility.md)
+- [06 - HTML5 APIs & Modern HTML](frontend/html/Notes/06-html5-apis-modern.md)
 
 ## Frontend — CSS
 Notes live in [`frontend/css/notes/`](frontend/css/notes).
@@ -154,6 +179,9 @@ Notes live in [`frontend/css/notes/`](frontend/css/notes).
 - [02 - CSS Layout & Positioning](frontend/css/notes/02-css-layout.md)
 - [03 - CSS3 Features](frontend/css/notes/03-css3.md)
 - [04 - Responsive Design: Flexbox, Grid & Media Queries](frontend/css/notes/04-responsive-flexbox-grid.md)
+- [05 - Cascade, Specificity & The Box Model](frontend/css/notes/05-cascade-specificity-boxmodel.md)
+- [06 - Transitions, Transforms & Animations](frontend/css/notes/06-transitions-transforms-animations.md)
+- [07 - Custom Properties, Functions & Modern CSS](frontend/css/notes/07-variables-functions-modern-css.md)
 
 ## Frontend — JavaScript
 Notes live in [`frontend/javascript/notes/`](frontend/javascript/notes).
@@ -168,11 +196,19 @@ Notes live in [`frontend/javascript/notes/`](frontend/javascript/notes).
 - [08 - Spread & Destructuring](frontend/javascript/notes/08-spread-destructuring.md)
 - [09 - DOM Manipulation & Events](frontend/javascript/notes/09-dom-events.md)
 - [10 - Asynchronous JavaScript (Promises, async/await, fetch)](frontend/javascript/notes/10-async-fetch.md)
+- [11 - Scope, Hoisting & Closures](frontend/javascript/notes/11-scope-closures.md)
+- [12 - Objects, Prototypes & Classes](frontend/javascript/notes/12-objects-prototypes-classes.md)
+- [13 - Modules (ESM & CommonJS)](frontend/javascript/notes/13-modules.md)
+- [14 - Error Handling & Debugging](frontend/javascript/notes/14-error-handling.md)
+- [15 - Browser Storage & Cookies](frontend/javascript/notes/15-storage-cookies.md)
 
 ## Frontend — Bootstrap
 Notes live in [`frontend/bootstrap/notes/`](frontend/bootstrap/notes).
 
 - [01 - Bootstrap Framework](frontend/bootstrap/notes/01-bootstrap.md)
+- [02 - Bootstrap Grid & Layout](frontend/bootstrap/notes/02-grid-layout.md)
+- [03 - Bootstrap Components](frontend/bootstrap/notes/03-components.md)
+- [04 - Bootstrap Utilities & Customization](frontend/bootstrap/notes/04-utilities-customization.md)
 
 ---
 
@@ -188,6 +224,9 @@ Notes live in [`react/notes/`](react/notes).
 - [07 - Redux & Redux Toolkit](react/notes/07-redux.md)
 - [08 - Memoization & Lazy Loading (Performance)](react/notes/08-memoization-lazyloading.md)
 - [09 - Custom Hooks & Project Structure](react/notes/09-custom-hooks-structure.md)
+- [10 - Forms in React](react/notes/10-forms.md)
+- [11 - Testing React Applications](react/notes/11-testing.md)
+- [12 - React Patterns & Project Structure](react/notes/12-patterns-project.md)
 
 ---
 
