@@ -67,8 +67,6 @@ graph TD
 <details>
 <summary><strong>🖥️ Backend</strong> — Core Java · Advanced Java · Database · Spring</summary>
 
-<br>
-
 <details>
 <summary><strong>☕ Core Java</strong> (49 notes) — <code>backend/coreJava/notes/</code></summary>
 
@@ -205,8 +203,6 @@ graph TD
 <details>
 <summary><strong>🎨 Frontend</strong> — HTML · CSS · JavaScript · Bootstrap</summary>
 
-<br>
-
 <details>
 <summary><strong>📄 HTML</strong> (6 notes) — <code>frontend/html/Notes/</code></summary>
 
@@ -268,8 +264,6 @@ graph TD
 <details>
 <summary><strong>⚛️ React</strong> — Fundamentals · State · Routing · Performance · Patterns</summary>
 
-<br>
-
 <details>
 <summary><strong>Fundamentals &amp; Hooks</strong> (notes 01–03)</summary>
 
@@ -304,8 +298,6 @@ graph TD
 
 <details>
 <summary><strong>🔐 DevSecOps</strong> — Git · Docker · CI/CD · Kubernetes · IaC · Observability</summary>
-
-<br>
 
 <details>
 <summary><strong>Version Control &amp; Containers</strong> (notes 01–02)</summary>
