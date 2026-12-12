@@ -69,78 +69,78 @@ graph TD
 > <details>
 > <summary><strong>☕ Core Java</strong> — 49 notes · <code>backend/coreJava/notes/</code></summary>
 >
-> <details>
-> <summary><strong>Fundamentals</strong></summary>
+> > <details>
+> > <summary><strong>Fundamentals</strong></summary>
+> >
+> > - [01 - Input (Scanner)](backend/coreJava/notes/01-input-scanner.md)
+> > - [02 - Basic Arithmetic & Console I/O](backend/coreJava/notes/02-basic-arithmetic.md)
+> > - [03 - Random Numbers & Interactive Prompts](backend/coreJava/notes/03-random-and-interaction.md)
+> > - [04 - Conditionals (if / else)](backend/coreJava/notes/04-conditionals-if-else.md)
+> > - [05 - Conditional Practice (Calculator, Eligibility)](backend/coreJava/notes/05-conditional-practice.md)
+> > - [06 - Bitwise Arithmetic (Two's Complement)](backend/coreJava/notes/06-bitwise-arithmetic.md)
+> > - [07 - Random OTP Generation](backend/coreJava/notes/07-random-otp.md)
+> > - [08 - Nested Conditionals (Leap Year, Day Mapping)](backend/coreJava/notes/08-nested-conditionals.md)
+> > - [09 - `switch` Statements & Basic Loops](backend/coreJava/notes/09-switch-while.md)
+> > - [10 - `while` Loop Game Logic](backend/coreJava/notes/10-while-loop-game.md)
+> > - [11 - `for` Loops & Numeric Patterns](backend/coreJava/notes/11-for-loop-patterns.md)
+> > - [12 - `break` / `continue` / Labels & Basic Methods](backend/coreJava/notes/12-break-continue-methods.md)
+> > - [13 - Methods & Return Types](backend/coreJava/notes/13-methods-return-types.md)
+> > - [14 - Pattern Printing (Nested Loops)](backend/coreJava/notes/14-pattern-printing.md)
+> > - [15 - Object Methods & Menu-driven Programs](backend/coreJava/notes/15-object-methods-menu.md)
+> > - [16 - Arrays (Single-dimensional)](backend/coreJava/notes/16-arrays-basics.md)
+> > - [17 - Advanced Arrays (2D, Jagged, Varargs)](backend/coreJava/notes/17-advanced-arrays.md)
+> > - [18 - Tic Tac Toe (Game Loop & Win Detection)](backend/coreJava/notes/18-tic-tac-toe.md)
+> >
+> > </details>
 >
-> - [01 - Input (Scanner)](backend/coreJava/notes/01-input-scanner.md)
-> - [02 - Basic Arithmetic & Console I/O](backend/coreJava/notes/02-basic-arithmetic.md)
-> - [03 - Random Numbers & Interactive Prompts](backend/coreJava/notes/03-random-and-interaction.md)
-> - [04 - Conditionals (if / else)](backend/coreJava/notes/04-conditionals-if-else.md)
-> - [05 - Conditional Practice (Calculator, Eligibility)](backend/coreJava/notes/05-conditional-practice.md)
-> - [06 - Bitwise Arithmetic (Two's Complement)](backend/coreJava/notes/06-bitwise-arithmetic.md)
-> - [07 - Random OTP Generation](backend/coreJava/notes/07-random-otp.md)
-> - [08 - Nested Conditionals (Leap Year, Day Mapping)](backend/coreJava/notes/08-nested-conditionals.md)
-> - [09 - `switch` Statements & Basic Loops](backend/coreJava/notes/09-switch-while.md)
-> - [10 - `while` Loop Game Logic](backend/coreJava/notes/10-while-loop-game.md)
-> - [11 - `for` Loops & Numeric Patterns](backend/coreJava/notes/11-for-loop-patterns.md)
-> - [12 - `break` / `continue` / Labels & Basic Methods](backend/coreJava/notes/12-break-continue-methods.md)
-> - [13 - Methods & Return Types](backend/coreJava/notes/13-methods-return-types.md)
-> - [14 - Pattern Printing (Nested Loops)](backend/coreJava/notes/14-pattern-printing.md)
-> - [15 - Object Methods & Menu-driven Programs](backend/coreJava/notes/15-object-methods-menu.md)
-> - [16 - Arrays (Single-dimensional)](backend/coreJava/notes/16-arrays-basics.md)
-> - [17 - Advanced Arrays (2D, Jagged, Varargs)](backend/coreJava/notes/17-advanced-arrays.md)
-> - [18 - Tic Tac Toe (Game Loop & Win Detection)](backend/coreJava/notes/18-tic-tac-toe.md)
+> > <details>
+> > <summary><strong>Object-Oriented & Core Libraries</strong></summary>
+> >
+> > - [19 - Packages & Access Modifiers](backend/coreJava/notes/19-packages-modifiers.md)
+> > - [20 - Object-Oriented Programming (Encapsulation, Inheritance)](backend/coreJava/notes/20-oop.md)
+> > - [21 - Strings (Immutability & String Pool)](backend/coreJava/notes/21-strings.md)
+> > - [22 - StringBuilder and StringBuffer](backend/coreJava/notes/22-stringbuilder-stringbuffer.md)
+> > - [23 - Exception Handling](backend/coreJava/notes/23-exception-handling.md)
+> > - [24 - Collections Framework (Overview)](backend/coreJava/notes/24-collections-framework.md)
+> > - [25 - List, ArrayList and LinkedList](backend/coreJava/notes/25-list-arraylist-linkedlist.md)
+> > - [26 - Set, HashSet, LinkedHashSet and TreeSet](backend/coreJava/notes/26-set-hashset-treeset.md)
+> > - [27 - Map, HashMap and TreeMap](backend/coreJava/notes/27-map-hashmap-treemap.md)
+> > - [28 - Generics](backend/coreJava/notes/28-generics.md)
+> > - [29 - Abstraction, Interfaces and Abstract Classes](backend/coreJava/notes/29-abstraction-interfaces.md)
+> > - [30 - Polymorphism (Compile-time & Runtime)](backend/coreJava/notes/30-polymorphism.md)
+> > - [31 - Inner Classes and Nested Types](backend/coreJava/notes/31-inner-classes.md)
+> > - [32 - The Object Class (equals, hashCode, toString, clone)](backend/coreJava/notes/32-object-class-methods.md)
+> > - [33 - Wrapper Classes, Autoboxing & Enums](backend/coreJava/notes/33-wrapper-autoboxing-enums.md)
+> > - [34 - Java I/O (Streams, Files, Readers/Writers)](backend/coreJava/notes/34-java-io.md)
+> > - [35 - Serialization](backend/coreJava/notes/35-serialization.md)
+> >
+> > </details>
 >
-> </details>
+> > <details>
+> > <summary><strong>Concurrency, Functional & JVM</strong></summary>
+> >
+> > - [36 - Multithreading](backend/coreJava/notes/36-multithreading.md)
+> > - [37 - Concurrency Utilities (java.util.concurrent)](backend/coreJava/notes/37-concurrency-utils.md)
+> > - [38 - Lambda Expressions & Functional Interfaces](backend/coreJava/notes/38-lambda-functional-interface.md)
+> > - [39 - Streams API](backend/coreJava/notes/39-streams-api.md)
+> > - [40 - Date and Time API (java.time)](backend/coreJava/notes/40-date-time-api.md)
+> > - [41 - JDBC Basics (Core Java View)](backend/coreJava/notes/41-jdbc-basics.md)
+> > - [42 - Optional, Regular Expressions & Miscellaneous APIs](backend/coreJava/notes/42-optional-regex.md)
+> > - [43 - JVM Architecture, Memory Model & Garbage Collection](backend/coreJava/notes/43-jvm-memory-gc.md)
+> > - [44 - SOLID Principles](backend/coreJava/notes/44-solid-principles.md)
+> > - [45 - Design Patterns](backend/coreJava/notes/45-design-patterns.md)
+> >
+> > </details>
 >
-> <details>
-> <summary><strong>Object-Oriented & Core Libraries</strong></summary>
->
-> - [19 - Packages & Access Modifiers](backend/coreJava/notes/19-packages-modifiers.md)
-> - [20 - Object-Oriented Programming (Encapsulation, Inheritance)](backend/coreJava/notes/20-oop.md)
-> - [21 - Strings (Immutability & String Pool)](backend/coreJava/notes/21-strings.md)
-> - [22 - StringBuilder and StringBuffer](backend/coreJava/notes/22-stringbuilder-stringbuffer.md)
-> - [23 - Exception Handling](backend/coreJava/notes/23-exception-handling.md)
-> - [24 - Collections Framework (Overview)](backend/coreJava/notes/24-collections-framework.md)
-> - [25 - List, ArrayList and LinkedList](backend/coreJava/notes/25-list-arraylist-linkedlist.md)
-> - [26 - Set, HashSet, LinkedHashSet and TreeSet](backend/coreJava/notes/26-set-hashset-treeset.md)
-> - [27 - Map, HashMap and TreeMap](backend/coreJava/notes/27-map-hashmap-treemap.md)
-> - [28 - Generics](backend/coreJava/notes/28-generics.md)
-> - [29 - Abstraction, Interfaces and Abstract Classes](backend/coreJava/notes/29-abstraction-interfaces.md)
-> - [30 - Polymorphism (Compile-time & Runtime)](backend/coreJava/notes/30-polymorphism.md)
-> - [31 - Inner Classes and Nested Types](backend/coreJava/notes/31-inner-classes.md)
-> - [32 - The Object Class (equals, hashCode, toString, clone)](backend/coreJava/notes/32-object-class-methods.md)
-> - [33 - Wrapper Classes, Autoboxing & Enums](backend/coreJava/notes/33-wrapper-autoboxing-enums.md)
-> - [34 - Java I/O (Streams, Files, Readers/Writers)](backend/coreJava/notes/34-java-io.md)
-> - [35 - Serialization](backend/coreJava/notes/35-serialization.md)
->
-> </details>
->
-> <details>
-> <summary><strong>Concurrency, Functional & JVM</strong></summary>
->
-> - [36 - Multithreading](backend/coreJava/notes/36-multithreading.md)
-> - [37 - Concurrency Utilities (java.util.concurrent)](backend/coreJava/notes/37-concurrency-utils.md)
-> - [38 - Lambda Expressions & Functional Interfaces](backend/coreJava/notes/38-lambda-functional-interface.md)
-> - [39 - Streams API](backend/coreJava/notes/39-streams-api.md)
-> - [40 - Date and Time API (java.time)](backend/coreJava/notes/40-date-time-api.md)
-> - [41 - JDBC Basics (Core Java View)](backend/coreJava/notes/41-jdbc-basics.md)
-> - [42 - Optional, Regular Expressions & Miscellaneous APIs](backend/coreJava/notes/42-optional-regex.md)
-> - [43 - JVM Architecture, Memory Model & Garbage Collection](backend/coreJava/notes/43-jvm-memory-gc.md)
-> - [44 - SOLID Principles](backend/coreJava/notes/44-solid-principles.md)
-> - [45 - Design Patterns](backend/coreJava/notes/45-design-patterns.md)
->
-> </details>
->
-> <details>
-> <summary><strong>Modern Java & Advanced Topics</strong></summary>
->
-> - [46 - Modern Java Features (8 → 21)](backend/coreJava/notes/46-modern-java-features.md)
-> - [47 - Records & Sealed Types](backend/coreJava/notes/47-records-sealed-types.md)
-> - [48 - Reflection & Annotations](backend/coreJava/notes/48-reflection-annotations.md)
-> - [49 - NIO, Files & Networking](backend/coreJava/notes/49-nio-files-networking.md)
->
-> </details>
+> > <details>
+> > <summary><strong>Modern Java & Advanced Topics</strong></summary>
+> >
+> > - [46 - Modern Java Features (8 → 21)](backend/coreJava/notes/46-modern-java-features.md)
+> > - [47 - Records & Sealed Types](backend/coreJava/notes/47-records-sealed-types.md)
+> > - [48 - Reflection & Annotations](backend/coreJava/notes/48-reflection-annotations.md)
+> > - [49 - NIO, Files & Networking](backend/coreJava/notes/49-nio-files-networking.md)
+> >
+> > </details>
 >
 > </details>
 
@@ -177,47 +177,47 @@ graph TD
 > <details>
 > <summary><strong>🍃 Spring &amp; Spring Boot</strong> — 18 notes · <code>backend/spring/notes/</code></summary>
 >
-> <details>
-> <summary><strong>Core & Web</strong></summary>
+> > <details>
+> > <summary><strong>Core & Web</strong></summary>
+> >
+> > - [01 - Spring Core: IoC Container & Dependency Injection](backend/spring/notes/01-spring-core-ioc-di.md)
+> > - [02 - Spring Bean Scopes & Configuration](backend/spring/notes/02-bean-scopes-config.md)
+> > - [03 - Spring Boot: Auto-configuration & Starters](backend/spring/notes/03-spring-boot-intro.md)
+> > - [04 - Building REST APIs with Spring Boot](backend/spring/notes/04-rest-api.md)
+> > - [05 - Spring Data JPA & Hibernate](backend/spring/notes/05-spring-data-jpa.md)
+> > - [06 - Validation & Global Exception Handling](backend/spring/notes/06-validation-exception-handling.md)
+> > - [09 - Spring MVC & Thymeleaf](backend/spring/notes/09-spring-mvc-thymeleaf.md)
+> > - [10 - Spring AOP (Aspect-Oriented Programming)](backend/spring/notes/10-spring-aop.md)
+> >
+> > </details>
 >
-> - [01 - Spring Core: IoC Container & Dependency Injection](backend/spring/notes/01-spring-core-ioc-di.md)
-> - [02 - Spring Bean Scopes & Configuration](backend/spring/notes/02-bean-scopes-config.md)
-> - [03 - Spring Boot: Auto-configuration & Starters](backend/spring/notes/03-spring-boot-intro.md)
-> - [04 - Building REST APIs with Spring Boot](backend/spring/notes/04-rest-api.md)
-> - [05 - Spring Data JPA & Hibernate](backend/spring/notes/05-spring-data-jpa.md)
-> - [06 - Validation & Global Exception Handling](backend/spring/notes/06-validation-exception-handling.md)
-> - [09 - Spring MVC & Thymeleaf](backend/spring/notes/09-spring-mvc-thymeleaf.md)
-> - [10 - Spring AOP (Aspect-Oriented Programming)](backend/spring/notes/10-spring-aop.md)
+> > <details>
+> > <summary><strong>Security & Architecture</strong></summary>
+> >
+> > - [07 - Spring Security (Authentication & Authorization)](backend/spring/notes/07-spring-security.md)
+> > - [08 - JWT Authentication (Stateless API Security)](backend/spring/notes/08-jwt-authentication.md)
+> > - [11 - Microservices with Spring Boot & Spring Cloud](backend/spring/notes/11-microservices.md)
+> > - [12 - Configuration, Profiles, Caching & Scheduling](backend/spring/notes/12-config-caching-scheduling.md)
+> >
+> > </details>
 >
-> </details>
+> > <details>
+> > <summary><strong>Quality & Operations</strong></summary>
+> >
+> > - [13 - Testing Spring Boot Applications](backend/spring/notes/13-testing.md)
+> > - [14 - Actuator, Observability & Production Readiness](backend/spring/notes/14-actuator-observability.md)
+> > - [15 - Deploying Spring Boot (Docker, CI/CD, Cloud)](backend/spring/notes/15-deployment.md)
+> >
+> > </details>
 >
-> <details>
-> <summary><strong>Security & Architecture</strong></summary>
->
-> - [07 - Spring Security (Authentication & Authorization)](backend/spring/notes/07-spring-security.md)
-> - [08 - JWT Authentication (Stateless API Security)](backend/spring/notes/08-jwt-authentication.md)
-> - [11 - Microservices with Spring Boot & Spring Cloud](backend/spring/notes/11-microservices.md)
-> - [12 - Configuration, Profiles, Caching & Scheduling](backend/spring/notes/12-config-caching-scheduling.md)
->
-> </details>
->
-> <details>
-> <summary><strong>Quality & Operations</strong></summary>
->
-> - [13 - Testing Spring Boot Applications](backend/spring/notes/13-testing.md)
-> - [14 - Actuator, Observability & Production Readiness](backend/spring/notes/14-actuator-observability.md)
-> - [15 - Deploying Spring Boot (Docker, CI/CD, Cloud)](backend/spring/notes/15-deployment.md)
->
-> </details>
->
-> <details>
-> <summary><strong>Reactive, Boilerplate Reduction & Batch</strong></summary>
->
-> - [16 - WebClient & Reactive Programming (WebFlux)](backend/spring/notes/16-webclient-webflux.md)
-> - [17 - Reducing Boilerplate: Lombok & MapStruct](backend/spring/notes/17-lombok-mapstruct.md)
-> - [18 - Spring Batch & Application Events](backend/spring/notes/18-spring-batch-events.md)
->
-> </details>
+> > <details>
+> > <summary><strong>Reactive, Boilerplate Reduction & Batch</strong></summary>
+> >
+> > - [16 - WebClient & Reactive Programming (WebFlux)](backend/spring/notes/16-webclient-webflux.md)
+> > - [17 - Reducing Boilerplate: Lombok & MapStruct](backend/spring/notes/17-lombok-mapstruct.md)
+> > - [18 - Spring Batch & Application Events](backend/spring/notes/18-spring-batch-events.md)
+> >
+> > </details>
 >
 > </details>
 
