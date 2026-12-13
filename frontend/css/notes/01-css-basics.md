@@ -38,9 +38,3 @@ CSS selectors target elements to apply styles.
 - [code/02internal.html](../code/02internal.html) (internal `<style>` block)
 - [code/03external.html](../code/03external.html) (external stylesheet)
 - [code/style.css](../code/style.css) (example stylesheet)
-
-## Practice Exercises
-
-1. **Basic — Style a button.** In an external stylesheet set `.button { background-color: green; color: white; padding: 10px; }` and link it from the page. Expected: a green button with white text and 10px padding.
-2. **Intermediate — Win the cascade.** Give `.card` one color and `#main .card` another, predict the winner, then remove the ID selector. Expected: the ID rule wins; removing it reveals the class color.
-3. **Challenge — Three ways to add CSS.** Style the same `<h1>` with inline, internal, and external rules. Note which wins, then refactor to a single class. Expected: inline wins before the refactor; consistent styling after.

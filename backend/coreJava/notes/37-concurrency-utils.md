@@ -134,9 +134,3 @@ count.compareAndSet(expected, update);
 3. `CompletableFuture` = composable async pipelines.
 4. Concurrent collections avoid manual locking.
 5. Increment via `Atomic*`, not `volatile`.
-
-## Practice Exercises
-
-1. **Basic — Submit a `Callable`.** Use `Executors.newFixedThreadPool(2)` to submit `() -> 6 * 7`, print `future.get()`, then `shutdown()`. Expected output: `42`.
-2. **Intermediate — Compose a pipeline.** Chain `CompletableFuture.supplyAsync(() -> "arjun")` → `thenApply(String::toUpperCase)` → `thenApply(s -> s + "!")` and `join()`. Expected: `ARJUN!`.
-3. **Challenge — Coordinate workers.** Start 3 pooled tasks that each `countDown()` a `CountDownLatch(3)` and write to a `ConcurrentHashMap`; after `await()` print size. Expected: `all done, map size=3`.

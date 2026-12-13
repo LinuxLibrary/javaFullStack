@@ -260,9 +260,3 @@ flowchart LR
 4. Container queries size components by their container, not the viewport.
 5. `@layer` controls precedence before specificity.
 6. Prefer logical properties and modern color functions for global reach.
-
-## Practice Exercises
-
-1. **Basic — Design tokens.** Define `--brand` and `--space` on `:root`, then style a button with `var(--brand)` and `var(--space, 1rem)`. Expected: a themed button, with fallback spacing when the token is removed.
-2. **Intermediate — Theme switch.** Override `--bg`/`--fg` under `[data-theme="dark"]` and toggle the attribute on `<html>`. Expected: colors switch instantly with no duplicated component rules.
-3. **Challenge — Container-aware card.** Give a wrapper `container-type: inline-size`, switch the card to two columns at `@container (min-width: 400px)`, use a `clamp()` heading, and order styles with `@layer`. Expected: the card reflows by container width, the heading scales fluidly, and the utilities layer wins.

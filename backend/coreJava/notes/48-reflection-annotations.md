@@ -210,9 +210,3 @@ Proxies intercept calls — the basis of AOP, Spring `@Transactional`, and mocks
 4. `@Target` restricts where an annotation may be placed.
 5. Frameworks use reflection + annotations for DI, ORM, testing, serialization.
 6. Reflection is powerful but slower and bypasses compile-time safety.
-
-## Practice Exercises
-
-1. **Basic — Inspect a class.** Use `Class.forName("java.lang.String")` and `getDeclaredMethods()` to count methods whose name starts with `"is"`. Expected output: a positive count, e.g. `String 'is' methods: 6`.
-2. **Intermediate — Runtime annotation.** Define `@Retention(RUNTIME) @Target(TYPE) @interface Audited { String value(); }`, annotate a class, then read it via `isAnnotationPresent`/`getAnnotation`. Expected: prints the annotation's `value()`.
-3. **Challenge — Invoke reflectively.** Fetch a public method with `getMethod` and call `invoke` on an instance, surfacing `InvocationTargetException` causes. Expected: correct result for a valid call; wrapped cause when the method throws.

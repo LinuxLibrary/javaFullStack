@@ -33,9 +33,3 @@ for (int i = 0; i < nums.length; i++) {
 - [code/C37/LargestNum.java](../code/C37/LargestNum.java) (find max element)
 - [code/C37/SmallestNum.java](../code/C37/SmallestNum.java) (find min element)
 - [code/C37/Count.java](../code/C37/Count.java) (count elements meeting a condition)
-
-## Practice Exercises
-
-1. **Basic — Sum of array elements.** Create `int[] nums = {10, 20, 30, 40};` and use a `for` loop with `nums.length` to compute the sum. Expected output: `Sum: 100`.
-2. **Intermediate — Find min and max.** Given `int[] nums = {45, 12, 89, 3, 67}`, loop once to find both smallest and largest values. Expected output: `Min: 3, Max: 89`.
-3. **Challenge — Count evens and odds.** Given `int[] nums = {4, 7, 9, 2, 10, 3}`, count even and odd numbers using `% 2` and indexed access. Expected output: `Even: 3, Odd: 3`.

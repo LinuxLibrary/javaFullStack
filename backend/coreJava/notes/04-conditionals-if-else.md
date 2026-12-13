@@ -38,9 +38,3 @@ if (x % 2 == 0) {
 - [code/C19-Conditions/EvenOddIf.java](../code/C19-Conditions/EvenOddIf.java) (check even/odd using `if`)
 - [code/C19-Conditions/EvenOddIfElse.java](../code/C19-Conditions/EvenOddIfElse.java) (same with `else` branch)
 - [code/C19-Conditions/Largest.java](../code/C19-Conditions/Largest.java) (find largest of three numbers)
-
-## Practice Exercises
-
-1. **Basic — Positive, negative, or zero.** Read an integer (input: `-5`) and use `if / else if / else` with `<`, `>`, and `==` to classify it. Expected output: `Negative`.
-2. **Intermediate — Largest of three with comparisons.** Read three integers `15`, `42`, `27` and use `if / else if / else` with `&&` to print the largest value. Expected output: `Largest: 42`.
-3. **Challenge — Grade classifier.** Read a score `83` and print a grade using chained conditionals: `A` (>=90), `B` (>=75), `C` (>=50), else `F`; also reject invalid scores outside 0-100. For `83` expected output: `Grade: B`; for `105` expected: `Invalid score`.

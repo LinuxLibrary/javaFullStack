@@ -196,9 +196,3 @@ for (var j = 0; j < 3; j++) {
 3. A closure = function + its captured lexical environment.
 4. `let` in loops creates a fresh binding per iteration; `var` does not.
 5. Closures retain memory; clean up listeners and timers.
-
-## Practice Exercises
-
-1. **Basic — Counter.** Write `makeCounter()` that closes over `count` and returns an incrementing function. Expected: successive calls print `1`, `2`, `3`.
-2. **Intermediate — Fix the loop.** Print `0 1 2` using `let`, then reproduce the `var` bug and fix it with an IIFE. Expected: both fixed versions print `0 1 2`.
-3. **Challenge — Memoize and clean up.** Memoize a slow `square` function, keep a bank `balance` private, and store/`clearTimeout` a timer. Expected: repeated calls hit the cache, `balance` is inaccessible, and the timer is cleared.

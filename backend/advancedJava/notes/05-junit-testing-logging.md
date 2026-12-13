@@ -171,9 +171,3 @@ log.error("Failed to fetch user {}", id, exception);
 3. Test pyramid: many unit, fewer integration, few E2E.
 4. SLF4J is the facade; Logback/Log4j2 the implementation.
 5. Log with context, parameters, and without secrets.
-
-## Practice Exercises
-
-1. **Basic — Test Calculator.** Write `CalculatorTest` with `@BeforeEach`, one `assertEquals(5, add(2,3))`, and `assertThrows(ArithmeticException.class, ...)` for divide by zero. Expected: all tests green.
-2. **Intermediate — Mock the repository.** With `@ExtendWith(MockitoExtension.class)`, stub `repo.findById(1L)` to return `new User("Arjun")`, call the service, and `verify(repo).findById(1L)`. Expected: `"Arjun"` and verification passes.
-3. **Challenge — Parameterized + logging.** Add `@ParameterizedTest @CsvSource` cases for add/sub/mul and assert each result; log results with `log.info("{} {} = {}", ...)`. Expected: every case passes and no string concatenation appears in logs.

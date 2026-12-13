@@ -301,9 +301,3 @@ An IIFE runs immediately and can be used to create a local scope.
 
 ## Example file
 - [code/C03/01function.js](../code/C03/01function.js) (function definition + invocation)
-
-## Practice Exercises
-
-1. **Basic — Default parameter greeting.** Write `greet(name = "Guest")` that returns `Hello, <name>!`. Call with no arg and with `"Arjun"`. Expected output: `Hello, Guest!` and `Hello, Arjun!`.
-2. **Intermediate — Closure counter.** Create `makeCounter()` that returns a function incrementing a private `count`. Call it three times and log results. Expected output: `1`, `2`, `3`.
-3. **Challenge — Rest + reduce sum.** Write `sumAll(...nums)` that returns the total using `reduce`. Test `sumAll(2, 4, 6, 8)`. Expected output: `20`.
