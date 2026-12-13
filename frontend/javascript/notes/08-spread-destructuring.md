@@ -225,3 +225,23 @@ Defines where variables are accessible.
 - Use destructuring for clean code  
 - Prefer let/const over var  
 - Be careful with nested objects  
+
+## Code Example
+
+```js
+const personal = { name: "Arjun", mobile: "" };
+const professional = { company: "Acme", role: "Developer" };
+
+const merged = { ...personal, ...professional, mobile: "9999999999" };
+const { role, ...profile } = merged;
+
+console.log(merged.mobile); // "9999999999"
+console.log(role);          // "Developer"
+console.log(profile.name);  // "Arjun"
+```
+
+## Practice Exercises
+
+1. **Basic — Merge and override.** Spread `personalData` and `professionalData` into one object, then set `mobile` with spread. Expected output: `"9999999999"`, and the original objects are unchanged.
+2. **Intermediate — Destructure the rest.** Extract `role` and collect the remaining keys into `profile`, then mutate a nested object through the copy. Expected: `profile.name` exists and the nested object is still shared (shallow copy).
+3. **Challenge — Immutable list update.** Given an array of todo objects, replace one item by `id` with `{ ...item, done: true }` via `map`, then append a new item immutably. Expected: a new array with the update while the original array stays untouched.

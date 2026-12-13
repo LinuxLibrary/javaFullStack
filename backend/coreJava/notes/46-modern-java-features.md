@@ -217,3 +217,9 @@ flowchart TD
 4. Records generate accessors, `equals`, `hashCode`, `toString`.
 5. Sealed types restrict subclasses and enable exhaustive switches.
 6. Pattern matching removes casts and centralizes type-based logic.
+
+## Practice Exercises
+
+1. **Basic — `var` and text block.** Use `var` for an `ArrayList<String>` and a text block holding a two-line JSON snippet; print both. Expected: type inferred as `ArrayList<String>`; JSON keeps its newlines.
+2. **Intermediate — Switch expression.** Map a `DayOfWeek` (and `null`) to `"weekday"`/`"weekend"`/`"none"` using an arrow `switch` expression with `case null`. Expected: `SAT → weekend`, `null → none`.
+3. **Challenge — Sealed + record + pattern switch.** Define `sealed interface Shape permits Circle, Square`, records for each, and a `switch` computing `area` with no `default`. Expected: `Circle(2)` → `12.56` (rounded).

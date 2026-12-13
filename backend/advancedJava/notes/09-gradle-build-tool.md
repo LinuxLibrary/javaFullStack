@@ -222,3 +222,9 @@ gradle wrapper --gradle-version 8.5   # generate/upgrade wrapper once
 4. The wrapper pins Gradle version — commit it and use `./gradlew`.
 5. Multi-module via `settings.gradle.kts` `include(...)`.
 6. Gradle is faster/flexible; Maven is simpler/rigid.
+
+## Practice Exercises
+
+1. **Basic — Kotlin DSL project.** Write `build.gradle.kts` with the `java` plugin, a Java 21 toolchain, `mavenCentral()`, and the JUnit 5 dependency. Expected: `./gradlew build` succeeds.
+2. **Intermediate — Custom task.** Register `printVersion` that prints `project.version`, then run `./gradlew printVersion`. Expected output: `Version: 0.0.1`.
+3. **Challenge — Multi-module build.** Create `api` and `service` modules, `include(...)` both in `settings.gradle.kts`, and add `implementation(project(":api"))` in `service`. Expected: `./gradlew :service:build` compiles both and packages `service`.

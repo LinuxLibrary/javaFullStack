@@ -177,3 +177,9 @@ Encapsulates a request as an object (undo/redo, queuing).
 3. Structural: Adapter, Decorator, Proxy, Facade.
 4. Behavioral: Strategy, Observer, Template, Command.
 5. Prefer composition over inheritance.
+
+## Practice Exercises
+
+1. **Basic — Enum singleton.** Implement `Config.INSTANCE` as an `enum` Singleton exposing `get(String key)` backed by `System.getProperty`. Expected: two lookups return the same instance and value.
+2. **Intermediate — Factory with switch.** Build `NotificationFactory.create(String type)` returning `EmailNotification`/`SmsNotification` via a switch expression, throwing `IllegalArgumentException` otherwise. Expected: `create("email")` → `EmailNotification`.
+3. **Challenge — Pluggable strategy.** Define `PaymentStrategy` and inject it into `Checkout`; swap `CardPayment` for `UpiPayment` at runtime. Expected: `Checkout` prints `paid 100 via UPI`.

@@ -122,3 +122,9 @@ const byDesignation = employees.reduce((acc, e) => {
 - Use `const` for arrays when you don’t intend to reassign the variable; it still allows mutation of the array contents.
 - Prefer `===` for strict equality checks when matching string or numeric properties to avoid unexpected coercion.
 - When dealing with objects in arrays, remember you are working with references. Mutating an object affects all references to it.
+
+## Practice Exercises
+
+1. **Basic — Find by property.** From `[{name:"A",role:"admin"},{name:"B",role:"user"}]`, use `find` to get the admin object and log its name. Expected output: `A`.
+2. **Intermediate — Filter and map.** Given employees `[{name:"Sam",dept:"FE",onsite:true},{name:"Jo",dept:"BE",onsite:true},{name:"Al",dept:"FE",onsite:false}]`, return names of onsite FE employees. Expected output: `["Sam"]`.
+3. **Challenge — Reduce to totals.** Given `[{dept:"FE",salary:50},{dept:"BE",salary:40},{dept:"FE",salary:30}]`, compute total salary per dept with `reduce`. Expected output: `{ FE: 80, BE: 40 }`.
